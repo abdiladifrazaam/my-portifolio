@@ -12,7 +12,7 @@ Check out the live version of my portfolio:
 - Smooth & responsive animations powered by JavaScript and CSS
 - Modern, mobile-first UI/UX design
 - Showcases personal projects, skills, and experiences
-- Engaging interactive elements
+- Engaging interactive elements  
 - Clean code and best practices
 
 ## 🛠️ Built With
