@@ -8,7 +8,7 @@ Check out the live version of my portfolio:
 [abdiladif.vercel.app](#) <!-- Replace # with your live link if available -->
 
 ## 🎨 Features
-
+ 
 - Smooth & responsive animations powered by JavaScript and CSS
 - Modern, mobile-first UI/UX design
 - Showcases personal projects, skills, and experiences
