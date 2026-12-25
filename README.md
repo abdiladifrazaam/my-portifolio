@@ -3,16 +3,16 @@
 Welcome to my animated portfolio! This project is a product of my dedication to self-improvement and creativity. I designed and developed this portfolio to challenge myself, refine my skills, and create a space that truly reflects my work—before I strive to satisfy my honorable clients.
 
 ## 🚀 Live Demo
-
+  
 Check out the live version of my portfolio:  
 [abdiladif.vercel.app](#) <!-- Replace # with your live link if available -->
 
 ## 🎨 Features
-
+ 
 - Smooth & responsive animations powered by JavaScript and CSS
 - Modern, mobile-first UI/UX design
 - Showcases personal projects, skills, and experiences
-- Engaging interactive elements
+- Engaging interactive elements  
 - Clean code and best practices
 
 ## 🛠️ Built With
